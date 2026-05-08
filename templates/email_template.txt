@@ -1,0 +1,10 @@
+Hello {name},
+
+This is a reminder regarding your upcoming {reminder_type}.
+
+Date: {reminder_date}
+
+Please make sure to complete the required action on time.
+
+Thank You,
+Automation Team
